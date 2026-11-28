@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ValorMax Perú | App de inspecciones prediales</title>
+<meta name="description" content="ValorMax: app Android para inspección predial en campo, con mapa, tasación en USD y S/ y firma controlada por Gerencia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div style="background:#F1F5F2;color:#12211F;font-family:'Inter',system-ui,sans-serif;line-height:1.55">
+
+<!-- HERO -->
+<div style="position:relative;overflow:hidden;background:linear-gradient(180deg,#031A18 0%,#073D39 60%,#0B4F4A 100%);color:#fff;padding-bottom:140px">
+<div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 70% 30%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 30%,#000 10%,transparent 70%)"></div>
+<div style="position:absolute;right:-120px;top:-80px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(95,209,176,.32),transparent 65%)"></div>
+<div style="position:absolute;left:-160px;bottom:-200px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(242,169,59,.16),transparent 65%)"></div>
+
+<div class="nav" style="position:relative;max-width:1160px;margin:0 auto;padding:22px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<div style="display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:.02em">
+<svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 5l12 11"></path><path d="M7 14v13h18V14"></path><path d="M12 22l5-5 3 3 5-6"></path></svg>
+<span>ValorMax</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:26px;font-size:15px">
+<a class="link" href="#funciones" style="text-decoration:none;color:#B7D4CF;transition:color 160ms ease">Funciones</a>
+<a class="link" href="#roles" style="text-decoration:none;color:#B7D4CF;transition:color 160ms ease">Perfiles</a>
+<a class="link" href="#como-funciona" style="text-decoration:none;color:#B7D4CF;transition:color 160ms ease">Cómo funciona</a>
+<a class="btn" href="#descargar" style="text-decoration:none;background:var(--accent);color:#1B1405;font-weight:600;padding:11px 20px;border-radius:999px">Descargar APK</a>
+</div>
+</div>
+
+<div style="position:relative;max-width:1160px;margin:0 auto;padding:48px 24px 0;display:flex;flex-wrap:wrap;align-items:center;gap:48px">
+<div style="flex:1 1 480px;display:flex;flex-direction:column;gap:26px">
+<div class="rise" style="animation-delay:0ms;display:inline-flex;align-self:flex-start;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;color:#D6EAE6">
+<span style="width:8px;height:8px;border-radius:50%;background:#5FD1B0"></span>Versión piloto en uso · App Android
+</div>
+<h1 class="rise" style="animation-delay:60ms;margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-.025em">Tasa en campo.<br><span style="background:linear-gradient(90deg,#5FD1B0,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent">Firma con certeza.</span></h1>
+<p class="rise" style="animation-delay:120ms;margin:0;font-size:19px;color:#C4DDD8;max-width:520px">ValorMax lleva la inspección predial al celular del perito: ubica el predio en el mapa, registra áreas y valores, y guarda todo en la nube para que Gerencia revise y firme con trazabilidad.</p>
+<div class="rise" style="animation-delay:180ms;display:flex;flex-wrap:wrap;gap:14px;margin-top:6px">
+<a class="btn" href="https://drive.google.com/drive/folders/1cvTb87qHWcjqT-ar-rgVFVyXraO2mpsH?usp=sharing" style="text-decoration:none;display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#1B1405;font-weight:600;font-size:17px;padding:16px 28px;border-radius:999px;box-shadow:0 10px 30px rgba(242,169,59,.28)">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"></path><path d="m7 11 5 5 5-5"></path><path d="M5 20h14"></path></svg>Descargar APK</a>
+<a class="btn btn-ghost" href="https://drive.google.com/file/d/1pGvAoDwnUdVXexQh_Vw2JC7G7bvV1lMr/view?usp=sharing" style="text-decoration:none;display:inline-flex;align-items:center;gap:10px;border:1.5px solid #6FA39B;color:#fff;font-weight:600;font-size:17px;padding:16px 28px;border-radius:999px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg>Ver video demo</a>
+</div>
+<div class="rise" style="animation-delay:240ms;font-size:14px;color:#8FB5AF">Android 7.0 o superior · 11.4 MB · v1.0</div>
+</div>
+
+<!-- PHONE -->
+<div style="flex:0 1 400px;position:relative;display:flex;justify-content:center;margin:0 auto;padding:24px 0">
+<div class="rise" style="animation-delay:120ms;width:300px;height:610px;box-sizing:border-box;border:10px solid #0A1110;border-radius:44px;background:#fff;overflow:hidden;position:relative;box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 1.5px #1F3B37;transform:rotate(-2.5deg)">
+<div style="position:absolute;top:8px;left:50%;width:70px;height:18px;margin-left:-35px;border-radius:12px;background:#0A1110;z-index:3"></div>
+<div style="padding:34px 16px 10px;background:#F3F6F4;display:flex;flex-direction:column;gap:2px">
+<div style="font-size:12px;font-weight:700;color:#111">ValorMax Perú – Puntos: 2</div>
+<div style="font-size:11px;font-weight:600;color:#3F7A70">Perfil: Perito Técnico</div>
+</div>
+<div style="height:196px;position:relative;background-color:#DCE8E2;background-image:linear-gradient(#fff 2px,transparent 2px),linear-gradient(90deg,#fff 2px,transparent 2px);background-size:34px 34px;overflow:hidden">
+<div style="position:absolute;right:-30px;top:-20px;width:120px;height:90px;border-radius:50%;background:#BADCEA"></div>
+<div style="position:absolute;left:-20px;top:84px;width:360px;height:14px;background:#F5D89A;transform:rotate(-14deg)"></div>
+<div style="position:absolute;left:158px;top:-10px;width:10px;height:230px;background:#F7E7BD;transform:rotate(12deg)"></div>
+<div style="position:absolute;left:26px;top:128px;width:76px;height:50px;background:#C4E2BD;border-radius:12px"></div>
+<div style="position:absolute;left:122px;top:70px;width:46px;height:46px">
+<div class="pulse" style="position:absolute;inset:0;border-radius:50%;background:#1E7A55"></div>
+</div>
+<svg style="position:absolute;left:126px;top:64px" width="38" height="50" viewBox="0 0 34 46" aria-hidden="true"><path d="M17 45C17 45 3 28 3 17a14 14 0 0 1 28 0c0 11-14 28-14 28z" fill="#1E7A55" stroke="#0B3D2A" stroke-width="2"></path><circle cx="17" cy="17" r="5.5" fill="#fff"></circle></svg>
+</div>
+<div style="padding:10px 16px;display:flex;flex-direction:column;gap:9px;background:#fff">
+<div style="width:36px;height:4px;border-radius:2px;background:#D5DAD8;margin:0 auto"></div>
+<div style="font-size:11px;font-weight:700;color:#3F7A70;letter-spacing:.04em">DATOS VALORMAX</div>
+<div><div style="font-size:9px;font-weight:700;color:#222">USO *</div><div style="font-size:12px;font-weight:600;border-bottom:1px solid #444;padding:2px 0">Multifamiliar</div></div>
+<div><div style="font-size:9px;font-weight:700;color:#222">REF. UBICACIÓN (LAT / LNG)</div><div style="font-size:12px;font-weight:600;border-bottom:1px solid #444;padding:2px 0">-12.046875, -77.048020</div></div>
+<div style="display:flex;gap:10px">
+<div style="flex:1"><div style="font-size:9px;font-weight:700;color:#222">TIPO *</div><div style="font-size:12px;border-bottom:1px solid #444;padding:2px 0">Viviendas</div></div>
+<div style="flex:1"><div style="font-size:9px;font-weight:700;color:#222">SUBTIPO</div><div style="font-size:12px;border-bottom:1px solid #444;padding:2px 0">Casas urbanas</div></div>
+</div>
+<div style="display:flex;gap:10px">
+<div style="flex:1"><div style="font-size:9px;font-weight:700;color:#222">A.T. (M²) *</div><div style="font-size:12px;font-weight:600;border-bottom:1px solid #444;padding:2px 0">162.40</div></div>
+<div style="flex:1"><div style="font-size:9px;font-weight:700;color:#222">A.C. (M²) *</div><div style="font-size:12px;font-weight:600;border-bottom:1px solid #444;padding:2px 0">348.62</div></div>
+</div>
+<div style="background:#2F6F63;color:#fff;font-size:12px;font-weight:700;text-align:center;padding:9px;border-radius:999px;margin-top:2px">Guardar</div>
+</div>
+</div>
+<!-- floating chips -->
+<div class="floaty" style="position:absolute;left:-6px;top:84px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.95);color:#12211F;padding:10px 14px;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.28);font-size:13px;font-weight:600">
+<span style="width:26px;height:26px;border-radius:50%;background:#DDF3E9;color:#1E7A55;display:inline-flex;align-items:center;justify-content:center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg></span>Guardado correctamente
+</div>
+<div class="floaty" style="animation-delay:-3s;position:absolute;right:-8px;bottom:120px;background:rgba(255,255,255,.95);color:#12211F;padding:12px 16px;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.28)">
+<div style="font-size:11px;font-weight:600;color:#6B7B78">Gerencia · T.C. 3.78</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:17px">US$ 29,815.00</div>
+<div style="font-size:13px;font-weight:600;color:#1E7A55">S/ 112,700.70</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- STATS -->
+<div style="position:relative;max-width:1060px;margin:-84px auto 0;padding:0 24px">
+<div style="background:#fff;border-radius:28px;box-shadow:0 24px 60px rgba(6,46,43,.14);padding:32px 36px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between">
+<div style="flex:1 1 180px;display:flex;flex-direction:column;gap:4px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1;letter-spacing:-.02em;color:#0B4F4A">6</div>
+<div style="font-size:15px;color:#4A5C59">módulos completados</div>
+</div>
+<div style="flex:1 1 180px;display:flex;flex-direction:column;gap:4px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1;letter-spacing:-.02em;color:#0B4F4A">2</div>
+<div style="font-size:15px;color:#4A5C59">perfiles: Perito y Gerencia</div>
+</div>
+<div style="flex:1 1 180px;display:flex;flex-direction:column;gap:4px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1;letter-spacing:-.02em;color:#0B4F4A">11.4 MB</div>
+<div style="font-size:15px;color:#4A5C59">peso del APK</div>
+</div>
+<div style="flex:1 1 180px;display:flex;flex-direction:column;gap:4px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1;letter-spacing:-.02em;color:#0B4F4A">7.0+</div>
+<div style="font-size:15px;color:#4A5C59">versión mínima de Android</div>
+</div>
+</div>
+</div>
+
+<!-- PROBLEMA -->
+<div style="max-width:1160px;margin:0 auto;padding:96px 24px 0;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:700px">
+<div style="font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#1E7A55">El problema</div>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em">Tres fallas del levantamiento manual que ValorMax elimina.</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="card" style="flex:1 1 300px;background:#fff;border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:14px;border:1px solid #DDE6E2">
+<div style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#A2402C">ANTES</div>
+<div style="font-size:18px;font-weight:600;line-height:1.3">Coordenadas GPS anotadas a mano</div>
+<div style="height:1px;background:#E3EAE7"></div>
+<div style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#1E7A55">AHORA</div>
+<div style="font-size:16px;color:#3B4D4A">Un pin en el mapa captura la ubicación, y el campo de referencia se corrige cuando la señal falla.</div>
+</div>
+<div class="card" style="flex:1 1 300px;background:#fff;border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:14px;border:1px solid #DDE6E2">
+<div style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#A2402C">ANTES</div>
+<div style="font-size:18px;font-weight:600;line-height:1.3">Áreas que no admitían decimales</div>
+<div style="height:1px;background:#E3EAE7"></div>
+<div style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#1E7A55">AHORA</div>
+<div style="font-size:16px;color:#3B4D4A">Las áreas total y construida aceptan decimales libres, sin límites mínimos ni máximos.</div>
+</div>
+<div class="card" style="flex:1 1 300px;background:#fff;border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:14px;border:1px solid #DDE6E2">
+<div style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#A2402C">ANTES</div>
+<div style="font-size:18px;font-weight:600;line-height:1.3">Firma del informe sin trazabilidad</div>
+<div style="height:1px;background:#E3EAE7"></div>
+<div style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#1E7A55">AHORA</div>
+<div style="font-size:16px;color:#3B4D4A">Todo registro nace «No firmado». Solo Gerencia firma, y la fecha de entrega es la del día de la firma.</div>
+</div>
+</div>
+</div>
+
+<!-- FUNCIONES BENTO -->
+<div id="funciones" style="max-width:1160px;margin:0 auto;padding:96px 24px 0;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:700px">
+<div style="font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#1E7A55">Funciones</div>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em">Todo lo que el perito necesita, en una sola pantalla.</h2>
+</div>
+<div class="bento">
+
+<div class="card s8" style="background:linear-gradient(135deg,#062E2B,#0B4F4A);color:#fff;border-radius:28px;padding:36px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;overflow:hidden">
+<div style="flex:1 1 260px;display:flex;flex-direction:column;gap:12px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.1em;color:#5FD1B0">MAPA + FICHA FLOTANTE</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;line-height:1.15">Mapa a pantalla completa con GPS en tiempo real</div>
+<div style="font-size:16px;color:#B7D4CF">Ve tu posición, mueve el pin sobre el predio y completa la ficha «Datos ValorMax» sin salir del mapa.</div>
+</div>
+<div style="flex:1 1 240px;height:190px;border-radius:20px;position:relative;overflow:hidden;background-color:#CFE0DA;background-image:linear-gradient(#fff 2px,transparent 2px),linear-gradient(90deg,#fff 2px,transparent 2px);background-size:36px 36px">
+<div style="position:absolute;left:-20px;top:100px;width:420px;height:14px;background:#F5D89A;transform:rotate(-10deg)"></div>
+<div style="position:absolute;left:30px;top:20px;width:80px;height:56px;background:#C0DEB8;border-radius:12px"></div>
+<div style="position:absolute;left:46%;top:44%;width:44px;height:44px;margin:-22px 0 0 -22px"><div class="pulse" style="position:absolute;inset:0;border-radius:50%;background:#2F7BE8"></div></div>
+<div style="position:absolute;left:46%;top:44%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#2F7BE8;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.3)"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:46px;background:#fff;border-radius:16px 16px 0 0;padding:10px 16px;box-sizing:border-box">
+<div style="width:30px;height:4px;border-radius:2px;background:#D5DAD8;margin:0 auto 6px"></div>
+<div style="font-size:10px;font-weight:700;color:#3F7A70;letter-spacing:.04em">DATOS VALORMAX</div>
+</div>
+</div>
+</div>
+
+<div class="card s4" style="background:#fff;border:1px solid #DDE6E2;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.1em;color:#1E7A55">UBICACIÓN EDITABLE</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;line-height:1.2">Corrige el GPS cuando rebote entre edificios</div>
+<div style="margin-top:auto;border-bottom:2px solid #0B4F4A;padding:8px 0;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:space-between"><span>-12.098368, -77.005893</span><span style="width:2px;height:20px;background:#1E7A55"></span></div>
+</div>
+
+<div class="card s4" style="background:#fff;border:1px solid #DDE6E2;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.1em;color:#1E7A55">DECIMALES LIBRES</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;line-height:1.2">Áreas exactas, sin truncar</div>
+<div style="margin-top:auto;display:flex;align-items:baseline;gap:8px"><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:44px;letter-spacing:-.02em;color:#0B4F4A">348.62</span><span style="font-size:16px;font-weight:600;color:#5A6C69">m² A.C.</span></div>
+</div>
+
+<div class="card s4" style="background:#EAF6F0;border:1px solid #CFE6DB;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:center;justify-content:space-between"><div style="font-size:13px;font-weight:600;letter-spacing:.1em;color:#1E7A55">MONTOS DE TASACIÓN</div><div style="font-size:12px;font-weight:600;background:#fff;border-radius:999px;padding:4px 10px;color:#3B4D4A">Solo Gerencia</div></div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;line-height:1.2">Dólares y soles al instante</div>
+<div style="margin-top:auto;display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600"><div style="display:flex;justify-content:space-between"><span style="color:#5A6C69">US$</span><span>29,815.00</span></div><div style="display:flex;justify-content:space-between"><span style="color:#5A6C69">S/ (T.C. 3.78)</span><span>112,700.70</span></div></div>
+</div>
+
+<div class="card s4" style="background:#fff;border:1px solid #DDE6E2;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.1em;color:#1E7A55">TIPO Y SUBTIPO</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;line-height:1.2">El subtipo cambia según el tipo</div>
+<div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;font-size:14px;font-weight:500"><span style="background:#0B4F4A;color:#fff;padding:7px 14px;border-radius:999px">Viviendas</span><span style="background:#EEF3F1;padding:7px 14px;border-radius:999px">Casas urbanas</span><span style="background:#EEF3F1;padding:7px 14px;border-radius:999px">Casas de playa</span></div>
+</div>
+
+<div class="card s8" style="background:#fff;border:1px solid #DDE6E2;border-radius:28px;padding:36px;display:flex;flex-wrap:wrap;gap:28px;align-items:center">
+<div style="flex:1 1 260px;display:flex;flex-direction:column;gap:12px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.1em;color:#1E7A55">FIRMA CONTROLADA</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;line-height:1.15">Solo Gerencia firma, y con la fecha de hoy</div>
+<div style="font-size:16px;color:#3B4D4A">Al marcar «Firmado», la fecha de entrega del informe queda en el día de la firma. Ni antes ni después.</div>
+</div>
+<div style="flex:1 1 240px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;align-items:center;gap:12px;background:#FBEDEA;border-radius:16px;padding:14px 18px;font-size:15px;font-weight:600;color:#8A3524"><span style="width:20px;height:20px;border-radius:6px;border:2px solid #C98577;background:#fff"></span>No firmado</div>
+<div style="display:flex;align-items:center;gap:12px;background:#E3F5EC;border-radius:16px;padding:14px 18px;font-size:15px;font-weight:600;color:#17613F"><span style="width:20px;height:20px;border-radius:6px;background:#1E7A55;display:inline-flex;align-items:center;justify-content:center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg></span>Firmado · 07/11/2026</div>
+</div>
+</div>
+
+<div class="card s4" style="background:#fff;border:1px solid #DDE6E2;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;font-weight:600;letter-spacing:.1em;color:#1E7A55">BÚSQUEDA</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;line-height:1.2">Encuentra un punto y salta a su ubicación</div>
+<div style="margin-top:auto;border:1px solid #DDE6E2;border-radius:14px;padding:10px 14px;background:#F6F9F7"><div style="font-size:14px;font-weight:600">vivienda</div><div style="font-size:12px;color:#3F7A70;font-weight:600">Lima · Avenida de las Artes Sur</div></div>
+</div>
+
+</div>
+</div>
+
+<!-- PERFILES -->
+<div id="roles" style="max-width:1160px;margin:0 auto;padding:96px 24px 0;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:700px">
+<div style="font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#1E7A55">Dos perfiles</div>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em">Cada persona ve y hace lo que le corresponde.</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="card" style="flex:1 1 440px;background:#fff;border:1px solid #DDE6E2;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:18px">
+<div style="display:inline-flex;align-self:flex-start;font-size:13px;font-weight:600;background:#E3F5EC;color:#17613F;padding:6px 14px;border-radius:999px">Ingreso directo, sin contraseña</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:700;letter-spacing:-.01em">Perito Técnico</div>
+<div style="font-size:16px;color:#3B4D4A">Operador de campo: toma los datos del predio y los registra.</div>
+<div style="display:flex;flex-direction:column;gap:12px;font-size:16px">
+<div style="display:flex;gap:12px"><span style="color:#1E7A55;font-weight:700">✓</span>Ve su ubicación en el mapa y marca el predio</div>
+<div style="display:flex;gap:12px"><span style="color:#1E7A55;font-weight:700">✓</span>Completa la ficha y guarda el registro</div>
+<div style="display:flex;gap:12px"><span style="color:#1E7A55;font-weight:700">✓</span>Busca los puntos ya registrados</div>
+<div style="display:flex;gap:12px;color:#6B7B78"><span style="font-weight:700">–</span>No edita ni elimina registros guardados</div>
+<div style="display:flex;gap:12px;color:#6B7B78"><span style="font-weight:700">–</span>Los montos de tasación no se muestran en su perfil</div>
+</div>
+</div>
+<div class="card" style="flex:1 1 440px;background:linear-gradient(135deg,#062E2B,#0B4F4A);color:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:18px">
+<div style="display:inline-flex;align-self:flex-start;font-size:13px;font-weight:600;background:rgba(255,255,255,.12);color:#D6EAE6;padding:6px 14px;border-radius:999px">Correo y contraseña</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:700;letter-spacing:-.01em">Gerencia / Supervisión</div>
+<div style="font-size:16px;color:#B7D4CF">Auditoría y control: revisa, corrige y firma cada expediente.</div>
+<div style="display:flex;flex-direction:column;gap:12px;font-size:16px">
+<div style="display:flex;gap:12px"><span style="color:#5FD1B0;font-weight:700">✓</span>Consulta todos los puntos y busca por nombre</div>
+<div style="display:flex;gap:12px"><span style="color:#5FD1B0;font-weight:700">✓</span>Ve los montos de tasación en dólares y soles</div>
+<div style="display:flex;gap:12px"><span style="color:#5FD1B0;font-weight:700">✓</span>Edita datos incorrectos y elimina registros</div>
+<div style="display:flex;gap:12px"><span style="color:#5FD1B0;font-weight:700">✓</span>Marca el expediente como «Firmado» al concluir la revisión</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- CÓMO FUNCIONA -->
+<div id="como-funciona" style="max-width:1160px;margin:0 auto;padding:96px 24px 0;display:flex;flex-direction:column;gap:44px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:700px">
+<div style="font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#1E7A55">Cómo funciona</div>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em">De la visita al expediente firmado, en cuatro pasos.</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="card" style="flex:1 1 240px;box-sizing:border-box;background:#fff;border:1px solid #DDE6E2;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<div style="width:44px;height:44px;border-radius:50%;background:var(--accent);color:#1B1405;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center">1</div>
+<div style="font-size:19px;font-weight:600;line-height:1.25">Ingresa según tu rol</div>
+<div style="font-size:15px;color:#3B4D4A">El perito entra directo. Gerencia ingresa con su correo y contraseña.</div>
+</div>
+<div class="card" style="flex:1 1 240px;box-sizing:border-box;background:#fff;border:1px solid #DDE6E2;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<div style="width:44px;height:44px;border-radius:50%;background:var(--accent);color:#1B1405;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center">2</div>
+<div style="font-size:19px;font-weight:600;line-height:1.25">Ubica el predio</div>
+<div style="font-size:15px;color:#3B4D4A">Mueve el pin en el mapa o ajusta las coordenadas a mano.</div>
+</div>
+<div class="card" style="flex:1 1 240px;box-sizing:border-box;background:#fff;border:1px solid #DDE6E2;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<div style="width:44px;height:44px;border-radius:50%;background:var(--accent);color:#1B1405;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center">3</div>
+<div style="font-size:19px;font-weight:600;line-height:1.25">Completa la ficha</div>
+<div style="font-size:15px;color:#3B4D4A">Uso, tipo, subtipo, áreas, valores y fecha de visita. Confirma y guarda.</div>
+</div>
+<div class="card" style="flex:1 1 240px;box-sizing:border-box;background:#fff;border:1px solid #DDE6E2;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<div style="width:44px;height:44px;border-radius:50%;background:var(--accent);color:#1B1405;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center">4</div>
+<div style="font-size:19px;font-weight:600;line-height:1.25">Revisa y firma</div>
+<div style="font-size:15px;color:#3B4D4A">Gerencia consulta, corrige si hace falta y marca el expediente como firmado.</div>
+</div>
+</div>
+</div>
+
+<!-- TECNOLOGÍA -->
+<div style="max-width:1160px;margin:0 auto;padding:72px 24px 0">
+<div style="background:#fff;border:1px solid #DDE6E2;border-radius:28px;padding:30px 36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px">
+<div style="font-size:17px;font-weight:600">Construida con tecnología confiable</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;font-size:15px;font-weight:500">
+<div style="background:#EEF3F1;padding:9px 18px;border-radius:999px">Kotlin</div>
+<div style="background:#EEF3F1;padding:9px 18px;border-radius:999px">MapLibre</div>
+<div style="background:#EEF3F1;padding:9px 18px;border-radius:999px">Supabase · PostgreSQL con RLS</div>
+<div style="background:#EEF3F1;padding:9px 18px;border-radius:999px">Android 7.0+</div>
+</div>
+</div>
+</div>
+
+<!-- DESCARGA -->
+<div id="descargar" style="max-width:1160px;margin:0 auto;padding:72px 24px 0">
+<div style="position:relative;overflow:hidden;background:linear-gradient(135deg,#031A18,#0B4F4A);color:#fff;border-radius:36px;padding:60px 52px;display:flex;flex-wrap:wrap;gap:44px;align-items:center">
+<div style="position:absolute;right:-100px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(95,209,176,.3),transparent 65%)"></div>
+<div style="position:relative;flex:1 1 400px;display:flex;flex-direction:column;gap:18px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em">Instala ValorMax en tu Android.</h2>
+<p style="margin:0;font-size:17px;color:#C4DDD8">Descarga el APK, ábrelo y acepta la instalación. Si Android avisa que viene de una fuente desconocida, es normal: es una versión piloto fuera de la tienda.</p>
+<div style="font-size:14px;color:#8FB5AF">Versión piloto v1.0 · 11.4 MB · Requiere Android 7.0 o superior</div>
+</div>
+<div style="position:relative;flex:1 1 280px;display:flex;flex-direction:column;gap:14px">
+<a class="btn" href="https://drive.google.com/drive/folders/1cvTb87qHWcjqT-ar-rgVFVyXraO2mpsH?usp=sharing" style="text-decoration:none;text-align:center;background:var(--accent);color:#1B1405;font-weight:600;font-size:17px;padding:17px 24px;border-radius:999px;box-shadow:0 10px 30px rgba(242,169,59,.28)">Descargar APK</a>
+<a class="btn btn-ghost" href="https://drive.google.com/file/d/1pGvAoDwnUdVXexQh_Vw2JC7G7bvV1lMr/view?usp=sharing" style="text-decoration:none;text-align:center;border:1.5px solid #6FA39B;color:#fff;font-weight:600;font-size:17px;padding:16px 24px;border-radius:999px">Ver video demo (2–3 min)</a>
+<a class="btn btn-ghost" href="https://github.com/JHF2511/ValorMax" style="text-decoration:none;text-align:center;border:1.5px solid #6FA39B;color:#fff;font-weight:600;font-size:17px;padding:16px 24px;border-radius:999px">Ver código en GitHub</a>
+</div>
+</div>
+</div>
+
+<!-- EQUIPO -->
+<div style="max-width:1160px;margin:0 auto;padding:96px 24px 0;display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:700px">
+<div style="font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#1E7A55">El equipo</div>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em">Hecha por estudiantes de Ingeniería de Sistemas.</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="card" style="flex:1 1 280px;background:#fff;border:1px solid #DDE6E2;border-radius:24px;padding:26px;display:flex;align-items:center;gap:18px">
+<div style="flex:0 0 54px;width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#0B4F4A,#1E7A55);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center">RM</div>
+<div style="display:flex;flex-direction:column;gap:2px"><div style="font-size:17px;font-weight:600;line-height:1.25">Ronaldo Sebastián Medina Leiva</div><div style="font-size:14px;color:#4A5C59">Líder de proyecto · API REST y autenticación</div></div>
+</div>
+<div class="card" style="flex:1 1 280px;background:#fff;border:1px solid #DDE6E2;border-radius:24px;padding:26px;display:flex;align-items:center;gap:18px">
+<div style="flex:0 0 54px;width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#0B4F4A,#1E7A55);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center">JH</div>
+<div style="display:flex;flex-direction:column;gap:2px"><div style="font-size:17px;font-weight:600;line-height:1.25">Jeremy Adrian Huaccani Flores</div><div style="font-size:14px;color:#4A5C59">Geolocalización · QA · Backend</div></div>
+</div>
+<div class="card" style="flex:1 1 280px;background:#fff;border:1px solid #DDE6E2;border-radius:24px;padding:26px;display:flex;align-items:center;gap:18px">
+<div style="flex:0 0 54px;width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#0B4F4A,#1E7A55);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center">DG</div>
+<div style="display:flex;flex-direction:column;gap:2px"><div style="font-size:17px;font-weight:600;line-height:1.25">Daniel Alexis Gómez Orihuela</div><div style="font-size:14px;color:#4A5C59">Frontend móvil · UI y formularios</div></div>
+</div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div style="background:#031A18;color:#8FB5AF;margin-top:96px">
+<div style="max-width:1160px;margin:0 auto;padding:32px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px">
+<div>ValorMax Perú · Prototipo desarrollado para Corporativo Polyfusion S.A.C.</div>
+<div>Proyecto académico · Programación Móvil · UCH · 2026</div>
+</div>
+</div>
+
+</div>
+</body>
+</html>
